@@ -1,4 +1,6 @@
 #include <iostream>
+
+//Sinus 
 double Sinus(double x, double klein) {
     
   
@@ -16,9 +18,9 @@ zeahler_helfer +=2;
 return sin;
 }
 
+// cosinus 
 double Cosinus(double x, double klein){
-    
-  
+ 
 double cos=0; 
 
 // für die Taylorentwicklung
@@ -38,7 +40,7 @@ return cos;
 }
 
 
-
+//Tangens 
 double tangenz(double x, double klein){
   double sin=Sinus(x, klein);
   double cos= Cosinus(x, klein);
@@ -94,7 +96,7 @@ std:: cin>>x;
 std:: cout<<" Wie groß soll ihr Epsilon >0 sein?(Je kleiner so genauer):";
 std:: cin >>klein; 
 
-//Für die auswahl 
+//Für die auswahl was augespuckt wird 
 switch (y){
     case 1:
     std::cout << "Sin("<<x<<")=" << Sinus(x, klein)<< std:: endl; 
@@ -110,13 +112,10 @@ switch (y){
     break;
     case 5:
     std:: cout << Wurz(x,klein) << std:: endl; 
-    break;
-    default:
-    std:: cout << "Ungültig!!"<< std:: endl; 
-}
+    
 return 0; 
 }
-    
+} 
 
 
 
