@@ -3,7 +3,11 @@ int main() {
 double x;
   
 double cos=0; 
+
+// für die Taylorentwicklung
 double zeahler_helfer=0;
+
+// Genauigkeit der Ausgabe
 double klein;
 std:: cout <<"Nenne mir die Zahl x von der du den Cosinus willst:"<< std:: endl;
 std:: cin >>x;
